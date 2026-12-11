@@ -1,0 +1,1 @@
+import{t as e}from"./progress.BmQkkP3x.js";function t(){let{read:t}=e();document.querySelectorAll(`.sidenav li[data-slug]`).forEach(e=>{e.classList.toggle(`is-read`,!!t[e.dataset.slug])})}t(),window.addEventListener(`otw-progress`,t),document.querySelector(`.sidenav [aria-current="page"]`)?.scrollIntoView({block:`center`});
