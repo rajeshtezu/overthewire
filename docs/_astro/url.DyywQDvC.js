@@ -1,0 +1,1 @@
+function e(e=``){return`${`/overthewire/`.replace(/\/$/,``)}/${e.replace(/^\//,``)}`}var t=t=>e(`chapters/${t}/`);export{t};
